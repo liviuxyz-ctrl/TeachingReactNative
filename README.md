@@ -1,3 +1,9 @@
+# Teaching React Native
+
+Hands-on React Native teaching material built with Expo: a banking app with authentication, navigation, and a Strapi backend, explained step by step.
+
+---
+
 # **npx create-expo-app@latest**
 # **npx create-strapi-app@latest backend --quickstart**
 # **fnm env --use-on-cd --shell powershell | Out-String | Invoke-Expression**
